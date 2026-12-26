@@ -41,6 +41,10 @@
 <tr><td>Taishin International Bank</td><td><a href="https://play.google.com/store/apps/details?id=tw.com.taishinbank.richart">Richart</a></td><td>v3.17.60 (31754)</td><td>禁止來自非官方應用商店的應用擁有無障礙服務、遠端控制、螢幕控制等權限，並於確認後退出</td></tr>
 </table>
 
+### 截圖
+
+部分應用之截圖位於 [screenshots](screenshots)。
+
 ### LICENSE
 
 [MIT LICENSE](LICENSE.txt)
