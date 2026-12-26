@@ -1,6 +1,8 @@
-## taiwanese-banks-on-degoogled-phone
+## Taiwanese Banks on DeGoogled Phone
 
 繁體中文 / 简体中文 / English
+
+臺灣各家銀行應用在 deGoogled Android 手機的相容性測試結果。 / 台湾各家银行应用在 deGoogled Android 手机的兼容容性测试结果。 / Compatibility test results of Taiwanese banking apps on deGoogled Android phone.
 
 ### 測試環境 / 测试环境 / Test Environment
 
