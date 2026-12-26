@@ -20,7 +20,7 @@
 - 裝置上存在通過 Obtainium 安裝且已獲得無障礙服務權限的應用 / 设备上存在通过 Obtainium 安装且已获得无障碍服务权限的应用 / Apps installed via Obtainium with Accessibility Service permissions granted on device
 - 測試日期 / 测试日期 / Test dates: 2026/12/24-2026/12/26 (YYYY/MM/DD)
 
-### 可進入登入頁面 / 可以进入登录页面 / Login Page Accessible
+### 可進入登入頁面 / 可进入登录页面 / Login Page Accessible
 
 <table>
 <tr><th>發布者 / 发布者 / Publisher</th><th>應用名稱與連結 / 应用名称和链接 / App Name and Link</th><th>版本 / 版本 / Version</th><th>備註 / 备注 / Remarks</th></tr>
