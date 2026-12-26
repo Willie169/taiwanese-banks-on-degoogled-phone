@@ -15,7 +15,7 @@
 
 <table>
 <tr><th>發行者</th><th>應用名稱與連結</th><th>版本</th><th>備註</th></tr>
-<tr><td>台北富邦商業銀行股份有限公司</td><td><a href="https://play.google.com/store/apps/details?id=com.fubon.aibank">Fubon+ Mobile Banking</a></td><td>v1.4.1 (140011)</td><td>不建議於root/JB或開啟USB偵錯下使用，截圖時提醒</td></tr>
+<tr><td>台北富邦商業銀行股份有限公司</td><td><a href="https://play.google.com/store/apps/details?id=com.fubon.aibank">Fubon+ Mobile Banking</a></td><td>v1.4.1 (140011)</td><td>彈窗稱不建議於root/JB或開啟USB偵錯下使用，截圖時提醒</td></tr>
 <tr><td>國泰世華銀行</td><td><a href="https://play.google.com/store/apps/details?id=com.catdaybk.mymobibank.android">國泰世華 行動銀行</a></td><td>v7.12.1101.70 (26121012)</td><td></td></tr>
 <tr><td>將來商業銀行股份有限公司</td><td><a href="https://play.google.com/store/apps/details?id=com.nextbank.ncbportal">將來銀行 NEXT BANK</a></td><td>v1.23.2 (723)</td><td>建議關閉USB偵錯，禁止截圖</td></tr>
 <tr><td>Taishin International Bank</td><td><a href="https://play.google.com/store/apps/details?id=tw.com.taishinbank.ccapp">Richart  Life</a></td><td>v5.722 (90360)</td><td>彈窗稱請勿使用USB偵錯，但仍可進入登入頁面，截圖時提醒</td></tr>
