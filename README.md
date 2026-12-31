@@ -12,7 +12,7 @@
 - Google Play: 已停用 / 已停用 / disabled
 - Google Play Service: 已啟用 / 已启用 / enabled
 - Google 帳號 / 账号 / account: 未登入 / 未登录 / not logged in
-- root: 從未 / 从未 / never
+- Root: 從未 / 从未 / never
 - 解鎖 / 解锁 / unlock Bootloader: 從未 / 从未 / never
 - USB 偵錯 / 调试 / debugging: 已啟用 / 已启用 / enabled
 - Shizuku: 運行中 / 运行中 / running
