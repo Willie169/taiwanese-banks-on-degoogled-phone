@@ -24,6 +24,8 @@
 
 <table>
 <tr><th>發布者 / 发布者 / Publisher</th><th>應用名稱與連結 / 应用名称和链接 / App Name and Link</th><th>版本 / 版本 / Version</th><th>備註 / 备注 / Remarks</th></tr>
+<tr><td>臺灣銀行</td><td><a href="https://play.google.com/store/apps/details?id=com.bot.ibank">BOT Mobile+</a></td><td>vV1.4.5 (51)</td><td>彈窗告知USB偵錯可能已開啟並詢問是否繼續。 / 弹窗告知USB调试可能已开启并询问是否继续。 / A pop-up states that USB debugging may be turned on and asks whether to continue.</td></tr>
+<tr><td>臺灣銀行</td><td><a href="https://play.google.com/store/apps/details?id=com.safego.bot.p.p">臺銀隨身Safe Go</a></td><td>v3.6.0002 (27)</td><td>彈窗告知請勿刷機或越獄。截圖時顯示提醒。 / 弹窗告知请勿刷机或越狱。截屏时显示提醒。 / A pop-up states that do not brush or jailbreak your device. A reminder is displayed when taking screenshots.</td></tr>
 <tr><td>台北富邦商業銀行股份有限公司</td><td><a href="https://play.google.com/store/apps/details?id=com.fubon.aibank">Fubon+ Mobile Banking</a></td><td>v1.4.1 (140011)</td><td>彈窗聲稱不建議於root/JB或開啟USB偵錯下使用。截圖時顯示提醒。 / 弹窗声称不建议于root/JB或开启USB调试下使用。截屏时显示提醒。 / A pop-up states that use under root/JB or with USB debugging enabled is not recommended. A reminder is displayed when taking screenshots.</td></tr>
 <tr><td>國泰世華銀行</td><td><a href="https://play.google.com/store/apps/details?id=com.catdaybk.mymobibank.android">國泰世華 行動銀行</a></td><td>v7.12.1101.70 (26121012)</td><td></td></tr>
 <tr><td>將來商業銀行股份有限公司</td><td><a href="https://play.google.com/store/apps/details?id=com.nextbank.ncbportal">將來銀行 NEXT BANK</a></td><td>v1.23.2 (723)</td><td>彈窗聲稱建議關閉USB偵錯。禁止截圖。 / 弹窗声称建议关闭USB调试。禁止截屏。 / A pop-up states that it is recommended to disable USB debugging. Screenshots are blocked.</td></tr>
